@@ -1,1 +1,1 @@
-[《AppUpdate API文档》](http://azhon.github.io/AppUpdate/index.html)
+<center>[《AppUpdate API文档》](http://azhon.github.io/AppUpdate/index.html)</center>
