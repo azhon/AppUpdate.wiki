@@ -1,38 +1,139 @@
-### 如遇到问题建议仔细阅读[README项目使用介绍](https://github.com/azhon/AppUpdate)，再有问题便可联系作者
+* v3.0.7（2022/02/19）
 
-### DownloadManager：配置文档
+  * [修复] 修复宿主页面关闭内容泄漏问题
+  
+* v3.0.6（2021/12/15）
 
-> 初始化使用`DownloadManager.getInstance(this)`
+   * [修复] Android 10以上发送通知栏消息bug
 
-| 属性             | 描述                                                                                    | 默认值                | 是否必须设置 |
-|:-------------- |:----------------------------------------------------------------------------------------- |:--------------------- |:------------ |
-| context        | 上下文                                                                                    | null                  | true         |
-| apkUrl         | apk的下载地址                                                                             | null                  | true         |
-| apkName        | apk下载好的名字                                                                           | null                  | true         |
-| downloadPath   | apk下载的位置 (2.7.0以上版本已过时)                                                       | getExternalCacheDir() | false        |
-| showNewerToast | 是否提示用户 "当前已是最新版本"                                                           | false                 | false        |
-| smallIcon      | 通知栏的图标(资源id)                                                                      | -1                    | true         |
-| configuration  | 这个库的额外配置                                                                          | null                  | false        |
-| apkVersionCode | 更新apk的versionCode <br>(如果设置了那么库中将会进行版本判断<br>下面的属性也就需要设置了)           | Integer.MIN_VALUE     | false        |
-| apkVersionName | 更新apk的versionName                                                                      | null                  | false        |
-| apkDescription | 更新描述                                                                                  | null                  | false        |
-| apkSize        | 新版本的安装包大小（单位M）                                                               | null                  | false        |
-| apkMD5         | 新安装包的md5（32位)                                                                      | null                  | false        |
+* v3.0.5（2021/08/12）
 
-### UpdateConfiguration：配置文档
+   * [修复] 优化下载线程池
 
-| 属性                  | 描述                                   | 默认值       |
-|:--------------------- |:-------------------------------------- |:------       |
-| notifyId              | 通知栏消息id                           | 1011         |
-| notificationChannel   | 适配Android O的渠道通知                | 详情查阅源码 |
-| httpManager           | 设置自己的下载过程                     | null         |
-| onDownloadListeners    | 下载过程的回调                         | null         |
-| jumpInstallPage       | 下载完成是否自动弹出安装页面           | true         |
-| showNotification      | 是否显示通知栏进度（后台下载提示）     | true         |
-| forcedUpgrade         | 是否强制升级                           | false        |
-| showBgdToast          | 是否提示 "正在后台下载新版本…"        | true         |
-| onButtonClickListener | 按钮点击事件回调                       | null         |
-| dialogImage           | 对话框背景图片资源(图片规范参考demo)   | -1           |
-| dialogButtonColor     | 对话框按钮的颜色                       | -1           |
-| dialogButtonTextColor | 对话框按钮的文字颜色                   | -1           |
-| dialogProgressBarColor| 对话框进度条和文字颜色                 | -1           |
+* v3.0.4（2021/05/07）
+
+  * [新增] 迁移至jitpack
+
+* v3.0.3（2020/12/24）
+
+  * [新增] 增加是否使用AppUpdate开关
+
+* v3.0.2（2020/10/21）
+
+  * [优化] 下载完成HttpDownloadManager释放下载监听器
+
+* v3.0.1（2020/10/10）
+
+  * [新增]增加下载过程监听适配器
+  * [优化]context使用软引用
+  * [优化]下载完成移除所有监听器
+
+* v3.0.0（2020/06/05）
+
+  * [修复] 解决高版本不能使用http明文网络请求问题
+  * [新增] 上报错误信息至服务器
+
+* v2.9.0（2020/04/08）
+
+  * [优化] FileProvider改为框架内置用户无需手动配置，使用更简单
+
+* v2.8.0（2020/02/21）
+
+  * [修复] LogUtil偶现空指针问题
+  * [优化] FileProvider改为框架内置，用户无需手动配置
+  * [优化] apkVersionCode的判断
+
+* v2.7.0（2019/12/30）
+
+  * [修复] 升级对话框当下载进度Max等于-1时，隐藏进度条
+  * [修复] 当下载进度Max等于-1时通知栏进度不显示百分比
+  * [优化] 移除自定义下载目录和`[存储权限]`申请代码
+  * [优化] 网络连接超时时间为30秒
+
+* v2.6.0（2019/11/27）
+
+  * 新增强制更新时内置对话框显示下载进度
+  * 优化Android Q下载完成无法弹出安装界面，显示一个完成通知
+  * 优化下载失败日志打印
+
+* v2.5.0（2019/10/25）
+
+  * 新增加apk下载MD5校验防止重复下载
+  * 优化NotificationUtil偶现空指针问题
+
+* v2.4.0
+
+  * 优化下载监听回调执行在主线程中
+  * 解决强制更新状态下去安装，用户取消安装Dialog无法继续安装bug
+
+* v2.3.0
+
+  * 优化DownloadManager.getInstance()空指针问题
+  * 移除断点下载逻辑，全部使用全量下载
+  * 解决强制更新下载失败，内置对话框无法关闭bug
+
+* v2.2.0
+
+  * 新增获取当前下载状态
+  * 通知栏下载进度支持显示百分比
+  * 新增支持重定向地址Url地址下载（http返回码301/302)
+
+* v2.1.0  
+
+  * 新增后台"正在后台下载新版本Toast"Toast开关
+  * 新增支持AndroidX
+
+* v2.0.0
+
+  * 新增安装完成启动新版本删除旧安装包文件
+  * 新增取消下载功能
+
+* v1.7.3
+
+  * 当下载地址返回http code 200且content-length = -1时，使用全量下载
+  * 优化下载参数检查将throw new exception改成return
+
+* v1.7.1
+
+  * 优化下载成功安装步骤出错时，通知栏提示不合理问题
+
+* v1.7.0
+
+  * 优化Log日志输出，所有Log的Tag以AppUpdate开头
+  * 优化使用`getExternalCacheDir()`目录时，不申请[存储]权限
+  * 对话框背景图片支持自定义了
+  * 支持中/英文双语
+
+* v1.5.6
+
+  * 新增Android N uri authorities授权设置
+
+* v1.5.5
+
+  * 解决部分下载地址无法获取到文件大小问题
+
+* v1.5.3
+
+  * 修复权限申请返回结果数组为空的情况   
+
+* v1.5.2
+
+  * 添加对话框按钮点击事件监听
+  * 启动下载服务时增加了通知栏开关状态检查，结果以打印日志的形式反馈
+
+* v1.5.1
+
+  * 修复部分手机频繁更新通知栏造成通知栏卡顿问题
+
+* v1.5.0
+
+  * 添加强制更新逻辑
+
+* v1.4.0
+
+  * 修复在Android O设备上更新进度手机一直震动问题
+
+* v1.2.0
+
+  * 添加是否提示用户 "当前已是最新版本" 的布尔值 
+  * 修复部分手机请求权限时抛出：`Only fullscreen opaque activities can request orientation`
