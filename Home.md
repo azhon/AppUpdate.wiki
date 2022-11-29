@@ -1,3 +1,8 @@
+* v4.2.4（2022/10/10）
+
+  * [修复] [Fix issues 135](https://github.com/azhon/AppUpdate/issues/135)
+  * [修复] [Fix issues 136](https://github.com/azhon/AppUpdate/issues/136)
+
 * v4.2.3（2022/09/13）
 
   * [优化] 从jitpack迁移至mavenCentral
