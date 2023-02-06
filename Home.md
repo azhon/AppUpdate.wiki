@@ -1,3 +1,8 @@
+* v4.2.6（2022/12/27）
+
+  * [优化] 隐藏部分Api
+  * [修复] [Issues 141](https://github.com/azhon/AppUpdate/issues/141)
+
 * v4.2.4（2022/10/10）
 
   * [修复] [Fix issues 135](https://github.com/azhon/AppUpdate/issues/135)
