@@ -3,6 +3,11 @@
   * [优化] 隐藏部分Api
   * [修复] [Issues 141](https://github.com/azhon/AppUpdate/issues/141)
 
+* v4.2.5（2022/11/29）
+
+  * [优化] 重命名所有资源文件名称，防止同名冲突导致的问题
+  * [修复] 内置对话框点击返回键没有回调bug
+
 * v4.2.4（2022/10/10）
 
   * [修复] [Fix issues 135](https://github.com/azhon/AppUpdate/issues/135)
