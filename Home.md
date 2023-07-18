@@ -1,3 +1,7 @@
+* v4.2.9（2023/05/24）
+
+  * [修复] [ISSUES #152](https://github.com/azhon/AppUpdate/issues/152)
+
 * v4.2.8（2023/03/06）
 
   * [优化] 内置对话框支持无障碍模式
