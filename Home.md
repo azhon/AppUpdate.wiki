@@ -1,3 +1,7 @@
+* v4.2.10（2023/07/18）
+
+  * [优化] [合并PR](https://github.com/azhon/AppUpdate/pull/154)
+
 * v4.2.9（2023/05/24）
 
   * [修复] [ISSUES #152](https://github.com/azhon/AppUpdate/issues/152)
