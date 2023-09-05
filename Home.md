@@ -1,3 +1,7 @@
+* v4.3.0（2023/08/01）
+
+  * [修复] 适配Android 13通知栏
+
 * v4.2.10（2023/07/18）
 
   * [优化] [合并PR](https://github.com/azhon/AppUpdate/pull/154)
