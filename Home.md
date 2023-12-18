@@ -1,3 +1,11 @@
+* v4.3.2（2023/12/18）
+
+  * [修复] Targeting S+ requires FLAG IMMUTABLE bug
+
+* v4.3.1（2023/09/05）
+
+  * [优化] 内置对话框适配pad
+
 * v4.3.0（2023/08/01）
 
   * [修复] 适配Android 13通知栏
