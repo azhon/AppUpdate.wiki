@@ -1,3 +1,11 @@
+* v4.3.4（2024/08/27）
+
+  * [优化] no-op 增加installApk函数
+
+* v4.3.3（2024/07/23）
+
+  * [优化] 没有改动，只想发布个版本
+
 * v4.3.2（2023/12/18）
 
   * [修复] Targeting S+ requires FLAG IMMUTABLE bug
