@@ -1,3 +1,11 @@
+* v4.3.6（2024/08/27）
+
+  * [优化] 修改DownloadManager的release()函数访问权限
+
+* v4.3.5（2024/08/27）
+
+  * [修复] DownloadManager单例释放bug
+
 * v4.3.4（2024/08/27）
 
   * [优化] no-op 增加installApk函数
